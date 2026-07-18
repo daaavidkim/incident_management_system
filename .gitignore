@@ -1,0 +1,22 @@
+# Database (contains local data, shouldn't be shared/versioned)
+*.db
+*.sqlite
+*.sqlite3
+ 
+# Python bytecode/cache
+__pycache__/
+*.pyc
+*.pyo
+ 
+# Virtual environments
+venv/
+env/
+.venv/
+ 
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ 
+.env
